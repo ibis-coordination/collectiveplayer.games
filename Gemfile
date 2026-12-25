@@ -24,7 +24,7 @@ gem "puma", "~> 8.2"
 gem "solid_cable", "~> 4.1"
 
 # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
-gem "kamal", "~> 2.12", require: false
+gem "kamal", "~> 2.13", require: false
 
 # Reduces disk IO in the container by writing tmpfs; used by Kamal
 gem "thruster", "~> 0.1", require: false
@@ -54,11 +54,11 @@ gem "stimulus-rails", "~> 1.3"
 gem "tzinfo-data", platforms: %i[ windows jruby ]
 
 # Reduces boot times through caching; required in config/boot.rb
-gem "bootsnap", "~> 1.26", require: false
+gem "bootsnap", "~> 1.27", require: false
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
-  gem "debug", "~> 1.11", platforms: %i[ mri windows ]
+  gem "debug", "~> 1.12", platforms: %i[ mri windows ]
 
   # Load environment variables from .env [https://github.com/bkeepers/dotenv]
   gem "dotenv-rails", "~> 3.2"
