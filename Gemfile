@@ -14,7 +14,7 @@ gem "rails", "~> 8.1"
 gem "sprockets-rails", "~> 3.5"
 
 # SQLite in development/test; Postgres in production (see database.yml)
-gem "sqlite3", "~> 2.10", group: [:development, :test]
+gem "sqlite3", "~> 2.11", group: [:development, :test]
 gem "pg", "~> 1.7", group: :production
 
 # Use the Puma web server [https://github.com/puma/puma]
@@ -58,7 +58,7 @@ gem "bootsnap", "~> 1.27", require: false
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
-  gem "debug", "~> 1.12", platforms: %i[ mri windows ]
+  gem "debug", "~> 1.13", platforms: %i[ mri windows ]
 
   # Load environment variables from .env [https://github.com/bkeepers/dotenv]
   gem "dotenv-rails", "~> 3.2"
